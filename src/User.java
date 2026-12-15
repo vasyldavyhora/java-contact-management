@@ -3,9 +3,9 @@
 import java.util.Objects;
 public class User<T> implements Comparable<User<?>> {
 
-  private String firstName;
-  private String surName;
-  private T contact;
+private final String firstName;
+private final String surName;
+private T contact;
 
   public User(String firstName, String surName, T contact) {
 
